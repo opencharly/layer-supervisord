@@ -73,7 +73,7 @@ charly logs <image>
   metadata.
 - `.agents/skills/supervisord/SKILL.md` — that skill's prose.
 - `templates/supervisord.header.conf` — the global config header.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
